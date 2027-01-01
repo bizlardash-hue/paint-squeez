@@ -1,0 +1,6 @@
+{
+  "name": "Paint Lab",
+  "description": "Interactive realistic paint mixing studio with squeezable metal tubes, ceramic bowl swirling, Kubelka-Munk subtractive pigment mixing, Color Match Challenge, and house/car/photo recoloring previews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
